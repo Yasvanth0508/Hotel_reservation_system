@@ -1,0 +1,56 @@
+.customer-page {
+  padding: 10px;
+}
+
+.customer-form {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 16px;
+  background: white;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.customer-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.customer-form input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.customer-form button {
+  width: fit-content;
+  padding: 8px 14px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 4px;
+}
+
+.customer-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.customer-table th,
+.customer-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.customer-table tr:hover {
+  background: #f0f8ff;
+}
+
+.page-error {
+  color: #b00020;
+  margin-bottom: 14px;
+}

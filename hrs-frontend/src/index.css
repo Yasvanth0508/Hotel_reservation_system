@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  background-color: #f7f7f7;
+  color: #222;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}

@@ -1,0 +1,62 @@
+.room-page {
+  padding: 10px;
+}
+
+.room-form {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 16px;
+  background: white;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.room-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.checkbox-label {
+  flex-direction: row;
+  align-items: center;
+}
+
+.room-form input,
+.room-form select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.room-form button {
+  width: fit-content;
+  padding: 8px 14px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 4px;
+}
+
+.room-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.room-table th,
+.room-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.room-table tr:hover {
+  background: #f0f8ff;
+}
+
+.page-error {
+  color: #b00020;
+  margin-bottom: 14px;
+}

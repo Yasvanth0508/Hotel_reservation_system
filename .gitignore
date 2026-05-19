@@ -1,0 +1,35 @@
+# Node.js
+node_modules/
+**/node_modules/
+
+# React build output
+hrs-frontend/build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*.local
+
+# Maven / Java
+target/
+**/target/
+hrs/.mvn/wrapper/maven-wrapper.jar
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Maven wrapper files are typically safe to track, but this repo already ignores the jar
+# Keep the wrapper scripts and properties if needed
+!hrs/.mvn/wrapper/maven-wrapper.properties

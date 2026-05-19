@@ -1,0 +1,72 @@
+.hotel-page {
+  padding: 10px;
+}
+
+.hotel-form,
+.room-form,
+.customer-form,
+.booking-form {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 16px;
+  background: white;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.hotel-form label,
+.room-form label,
+.customer-form label,
+.booking-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hotel-form input,
+.room-form input,
+.customer-form input,
+.booking-form input,
+.hotel-form select,
+.room-form select,
+.customer-form select,
+.booking-form select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.hotel-form button,
+.room-form button,
+.customer-form button,
+.booking-form button {
+  width: fit-content;
+  padding: 8px 14px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 4px;
+}
+
+.hotel-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.hotel-table th,
+.hotel-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.hotel-table tr:hover {
+  background: #f0f8ff;
+}
+
+.page-error {
+  color: #b00020;
+  margin-bottom: 14px;
+}
